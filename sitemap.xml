@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://warehouse.yangsimlab.com/</loc><lastmod>2026-11-25</lastmod>
+  <url><loc>https://warehouse.yangsimlab.com/</loc><lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/og/home.jpg</image:loc></image:image>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/home-1.jpg</image:loc></image:image>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/home-2.jpg</image:loc></image:image>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/home-3.jpg</image:loc></image:image>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/home-4.jpg</image:loc></image:image>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/home-5.jpg</image:loc></image:image></url>
-  <url><loc>https://warehouse.yangsimlab.com/columns/</loc><lastmod>2026-11-23</lastmod>
+  <url><loc>https://warehouse.yangsimlab.com/columns/</loc><lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/og/columns.jpg</image:loc></image:image>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/img/trust-mgf.jpg</image:loc></image:image>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/img/trust-book.jpg</image:loc></image:image>
@@ -49,20 +49,6 @@
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-movables-3.jpg</image:loc></image:image>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-movables-4.jpg</image:loc></image:image>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-movables-5.jpg</image:loc></image:image></url>
-  <url><loc>https://warehouse.yangsimlab.com/columns/property-all-risk/</loc><lastmod>2026-11-25</lastmod>
-    <image:image><image:loc>https://warehouse.yangsimlab.com/assets/og/col-property-all-risk.jpg</image:loc></image:image>
-    <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-property-all-risk-1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-property-all-risk-2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-property-all-risk-3.jpg</image:loc></image:image>
-    <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-property-all-risk-4.jpg</image:loc></image:image>
-    <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-property-all-risk-5.jpg</image:loc></image:image></url>
-  <url><loc>https://warehouse.yangsimlab.com/columns/inland-marine/</loc><lastmod>2026-11-25</lastmod>
-    <image:image><image:loc>https://warehouse.yangsimlab.com/assets/og/col-inland-marine.jpg</image:loc></image:image>
-    <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-inland-marine-1.jpg</image:loc></image:image>
-    <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-inland-marine-2.jpg</image:loc></image:image>
-    <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-inland-marine-3.jpg</image:loc></image:image>
-    <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-inland-marine-4.jpg</image:loc></image:image>
-    <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-inland-marine-5.jpg</image:loc></image:image></url>
   <url><loc>https://warehouse.yangsimlab.com/columns/warehouse-liability/</loc><lastmod>2026-11-25</lastmod>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/og/col-warehouse-liability.jpg</image:loc></image:image>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/columns-warehouse-liability-1.jpg</image:loc></image:image>
@@ -196,6 +182,6 @@
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/region-yongin-3.jpg</image:loc></image:image>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/region-yongin-4.jpg</image:loc></image:image>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/trust/region-yongin-5.jpg</image:loc></image:image></url>
-  <url><loc>https://warehouse.yangsimlab.com/about/</loc><lastmod>2026-11-21</lastmod>
+  <url><loc>https://warehouse.yangsimlab.com/about/</loc><lastmod>2026-12-06</lastmod>
     <image:image><image:loc>https://warehouse.yangsimlab.com/assets/og/about.jpg</image:loc></image:image></url>
 </urlset>

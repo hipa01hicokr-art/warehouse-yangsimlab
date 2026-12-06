@@ -16,8 +16,6 @@
 - [창고패키지보험](https://warehouse.yangsimlab.com/columns/warehouse-package/): 창고패키지보험, 재산·배상·휴업을 한 증권에 묶는 구조와 잘 맞는 창고, 과할 수 있는 창고를 비교했습니다. 가입 전 확인 순서도 점검해 보세요.
 - [도난보험](https://warehouse.yangsimlab.com/columns/theft/): 도난보험, 창고 도난에서 외부 침입 흔적 요건과 종업원 관련 제외, CCTV·재고 기록의 역할을 문답으로 정리했습니다. 증권 도난 담보를 확인해 보세요.
 - [동산보험](https://warehouse.yangsimlab.com/columns/movables/): 동산보험, 동산의 뜻과 창고 안 지게차·랙·팔레트·포장설비·사무집기 목록, 건물 보험과의 경계를 문답으로 정리했습니다. 동산 목록을 점검해 보세요.
-- [재산종합보험](https://warehouse.yangsimlab.com/columns/property-all-risk/): 재산종합보험, 창고의 누수·침수·랙 붕괴·지붕 파손 같은 비화재 사고로 포괄 방식과 열거 방식의 차이를 설명했습니다. 면책 조항을 함께 점검해 보세요.
-- [동산종합보험](https://warehouse.yangsimlab.com/columns/inland-marine/): 동산종합보험, 물류·보관업에서 화물과 장비가 창고를 떠나 운송·외부 보관·현장 반출을 거쳐 돌아오기까지 구간별 점검법을 정리했습니다.
 - [창고배상책임보험](https://warehouse.yangsimlab.com/columns/warehouse-liability/): 창고배상책임보험, 방문 기사 부상과 옆 창고로 번진 불, 지게차 사고까지 시설·운영 배상과 수탁물 배상의 차이를 정리했습니다.
 - [재고자산보험](https://warehouse.yangsimlab.com/columns/inventory/): 재고자산보험, 유통·도매 창고의 월별 재고 변동과 가입금액 기준, 매달 재고를 신고하는 보고식, 사고 후 입증 자료를 정리했습니다.
 - [물류창고보험](https://warehouse.yangsimlab.com/columns/logistics-warehouse-insurance/): 물류창고보험, 3PL 사업자가 화주 물류계약서의 보험 조항과 가입 증명서, 보관·하역·포장 업무별 책임을 단계별로 확인하는 법을 정리했습니다. 계약서 검토를 요청하세요.
