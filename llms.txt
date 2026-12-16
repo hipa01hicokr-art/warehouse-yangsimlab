@@ -35,28 +35,7 @@
 - [화물운송보험](https://warehouse.yangsimlab.com/columns/freight-transit-insurance/): 화물운송보험, 상법 운송보험의 보험기간과 보험가액, 운송인 배상과의 차이, 보험대위와 화주가 남길 기록, 자기 차량 운송 점검을 정리했습니다. 증권과 맞춰 보세요.
 
 ## 지역별 안내
-- [고양창고화재보험](https://warehouse.yangsimlab.com/region/goyang/): 원흥·삼송의 다층 도심 배송센터, 층별 임차와 신축 공사 위험까지 보는 고양 창고
-- [김포창고화재보험](https://warehouse.yangsimlab.com/region/gimpo/): 고촌물류단지에서 양촌·학운으로 넓어지는 라스트마일 거점, 창고 사이 번짐 위험이 큰 김포
-- [인천창고화재보험](https://warehouse.yangsimlab.com/region/incheon/): 항만·공항 수입화물과 보세창고, 초대형 풀필먼트가 3권역에 몰린 인천 창고의 화재 위험
-- [부천창고화재보험](https://warehouse.yangsimlab.com/region/bucheon/): 저온센터와 주류 도매 창고가 함께 있는 도심형 오정물류단지, 온도별로 달라지는 부천 창고의 위험
-- [시흥창고화재보험](https://warehouse.yangsimlab.com/region/siheung/): 시화산단 공장을 받쳐 주는 원자재·부품 창고, 소규모 임차 창고가 촘촘한 시흥 정왕동
-- [군포창고화재보험](https://warehouse.yangsimlab.com/region/gunpo/): 수도권 한가운데 약 70만㎡ 복합물류터미널, 택배 분류와 부지 임대 구조를 함께 봐야 하는 군포 창고
-- [의왕창고화재보험](https://warehouse.yangsimlab.com/region/uiwang/): 수도권 수출입 컨테이너의 약 80%를 다뤘던 의왕ICD, 컨테이너 조작장과 수출입 화물의 위험
-- [화성창고화재보험](https://warehouse.yangsimlab.com/region/hwaseong/): 동탄 집중에서 양감·장안으로 번지는 화성, 3PL·이커머스·패션 화물이 섞이는 창고
 - [용인창고화재보험](https://warehouse.yangsimlab.com/region/yongin/): 경기 대형 창고 20%가 있는 용인, 처인구 백암·양지에 몰린 상온 물류창고
-- [용인냉동창고화재보험](https://warehouse.yangsimlab.com/region/yongin-cold/): 수도권 저온물류 허브 남사읍, 단열재·냉동설비·온도 이탈을 함께 봐야 하는 냉동창고
-- [안성창고화재보험](https://warehouse.yangsimlab.com/region/anseong/): 3년 만에 물류센터 약 2배, 제조사 부품과 신기술 설비가 들어오는 안성 신흥 창고
-- [평택항창고화재보험](https://warehouse.yangsimlab.com/region/pyeongtaek-port/): 보세·냉동·해외직구 화물이 드나드는 평택항 배후단지, 통관 전 화물 책임이 핵심
-- [경기광주창고화재보험](https://warehouse.yangsimlab.com/region/gyeonggi-gwangju/): 물류센터 74%가 초월·도척·문형에 몰린 경기 광주, 이커머스 비중 높은 도시형 창고
-- [곤지암창고화재보험](https://warehouse.yangsimlab.com/region/gonjiam/): 곤지암IC를 중심으로 택배 허브와 상온 센터, 소형 임대창고가 함께 있는 권역
-- [이천창고화재보험](https://warehouse.yangsimlab.com/region/icheon/): 누적 공급 약 158만 평, 3PL이 절반을 넘고 대형 화재 이력이 가장 많은 수도권 물류 교차점
-- [여주창고화재보험](https://warehouse.yangsimlab.com/region/yeoju/): 최근 4년 공급이 약 3배, 양귀지구 대형 센터와 3PL·패션 수요가 모이는 가남읍
-- [음성창고화재보험](https://warehouse.yangsimlab.com/region/eumseong/): 감곡IC 주변에 대형 창고 허가가 몰리고, 산단 공장 물량을 받는 충북 음성의 물류 거점
-- [천안창고화재보험](https://warehouse.yangsimlab.com/region/cheonan/): 대형 의류 물류센터와 중소 물류기업용 공동물류센터가 함께 있는 경부축 충청 물류 핵심
-- [칠곡창고화재보험](https://warehouse.yangsimlab.com/region/chilgok/): 영남복합물류기지와 칠곡물류IC를 품은 왜관, 대구·경북 물류센터의 중심축
-- [부산신항창고화재보험](https://warehouse.yangsimlab.com/region/busan-newport/): 북컨·서컨 배후단지와 녹산·미음·생곡 국제산업물류도시에 모인 수출입 물류창고
-- [부산냉동창고화재보험](https://warehouse.yangsimlab.com/region/busan-cold/): 감천·장림·남부민동에 모인 수산물 냉동창고, 단열재와 냉매 설비가 핵심 위험
-- [김해창고화재보험](https://warehouse.yangsimlab.com/region/gimhae/): 부산 대체 입지로 떠오른 김해, 상동·주촌 4만 평급 센터와 산단 물류가 늘어나는 곳
 
 ## 상담
 - 전화: 010-8284-6593
